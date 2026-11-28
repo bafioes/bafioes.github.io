@@ -9,6 +9,6 @@ Il corso di calcolo numerico è un'introduzione all'analisi numerica. I suoi con
 
 Sebbene il file sia categorizzato nel gruppo [C], bisogna notare che le note sono state fedelmente trascritte da un file word (primo file da me redatto al computer!), dunque la loro affidabilità è alta.
 
-[Calcolo numerico](calcolo-numerico.pdf)
+[Calcolo numerico](Calcolo-Numerico.pdf)
 
 * [Torna alla homepage](/)
