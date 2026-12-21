@@ -10,6 +10,7 @@ title: Altro
 * [Meccanica Quantistica (wip)](meccanica-quantistica.html)
 * [Sistemi dinamici e meccanica classica](sistemi.html)
 * [Algoritmi e programmazione](poo.html)
+* [Statistica Matematica](statistica.html)
 
 
 * [Torna alla homepage](/)
