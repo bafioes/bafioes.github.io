@@ -7,7 +7,7 @@ title: Statistica Matematica
 
 Il corso di Statistica Matematica introduce il concetto di statistica e tratta temi riguardanti la statistica inferenziale. 
 
-[Meccanica Quantistica](statistica.pdf)
+[Statistica Matematica](statistica.pdf)
 
 * [Torna alla homepage](/)
 
